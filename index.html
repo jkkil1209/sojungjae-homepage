@@ -147,7 +147,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 .pbox{border-radius:14px;padding:24px;border:1px solid var(--line);background:#fff}
 .pbox.main{background:var(--navy);color:#fff;border:0}
 .big{font-size:clamp(38px,7vw,52px);font-weight:800;line-height:1.1;margin:8px 0}
-.big small{font-size:18px;font-weight:600}
+.big small{font-size:18px;font-weight:600;white-space:nowrap;display:inline-block}
 .pbox ul{margin:12px 0 0;padding-left:18px}
 .pbox li{margin:4px 0}
 .pbox.main li{opacity:.92}
@@ -155,6 +155,8 @@ figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 .pbox.main .note{color:#c9cfe6}
 .hl{color:var(--lime);font-weight:700}
 
+.fee{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.fee img{max-width:560px;width:100%;margin-top:14px;border:1px solid var(--line);border-radius:6px}
 /* faq */
 details{border-bottom:1px solid var(--line);padding:4px 0}
 summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;padding:14px 32px 14px 0;position:relative;min-height:44px}
@@ -193,7 +195,7 @@ footer a{color:#fff}
   <div class="wrap">
     <a class="logo" href="#top">소정재학원<small>노원역 관리형 독학재수학원</small></a>
     <nav aria-label="페이지 메뉴">
-      <a href="#manage">관리 방식</a><a href="#teachers">선생님</a><a href="#space">공부 환경</a><a href="#price">수강료</a><a href="#faq">자주 묻는 질문</a><a href="#map">오시는 길</a>
+      <a href="#manage">관리 방식</a><a href="#teachers">선생님</a><a href="#space">공부 환경</a><a href="#price">수강료</a><a href="#fee-notice">교습비 게시표</a><a href="#faq">자주 묻는 질문</a><a href="#map">오시는 길</a>
     </nav>
     <a class="tel-s" href="tel:0269527267">02-6952-7267</a>
   </div>
@@ -292,7 +294,7 @@ footer a{color:#fff}
           <li>모의고사비 1회 28,000원 별도</li>
           <li>급식 1식 7,900원, 선택 신청 (월~금 점심·저녁, 토 점심)</li>
         </ul>
-        <p class="note">서울특별시북부교육지원청 등록 제2023-7호. 교습비 게시표와 반환기준은 네이버 블로그 공지에서 보실 수 있습니다.</p>
+        <p class="note">서울특별시북부교육지원청 등록 제2023-7호. 교습비등 게시표는 아래에서 보실 수 있습니다.</p>
       </div>
       <div class="pbox">
         <h3>12월 31일까지 등록 혜택</h3>
@@ -303,6 +305,12 @@ footer a{color:#fff}
         </ul>
         <p class="note">접수: 방문, 네이버 예약, 전화</p>
       </div>
+    </div>
+    <div class="fee" id="fee-notice">
+      <h3>교습비등 게시표</h3>
+      <p class="note">「학원의 설립·운영 및 과외교습에 관한 법률」 제15조제3항에 따라 교습비등을 게시합니다. (2026년 11월 25일 현재) 독학재수반·윈터스쿨·검정고시반은 고등국영수1 과정입니다.</p>
+      <a href="images/fee-notice-20261125.jpg" target="_blank" rel="noopener"><img src="images/fee-notice-20261125.jpg" alt="소정재학원 교습비등 게시표(2026년 11월 25일 현재): 보습 고등국어 220,000원, 고등수학 340,000원, 고등영어 220,000원, 고등국영수1 650,000원, 고등국영수2 585,000원, 고등논술 250,000원, 기타경비 모의고사 28,000원" loading="lazy"></a>
+      <p class="note">사진을 누르면 크게 보입니다.</p>
     </div>
   </div>
 </section>
