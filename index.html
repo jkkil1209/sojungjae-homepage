@@ -2,6 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HCJ49MFQ9J"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HCJ49MFQ9J');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>소정재학원 | 노원역 1번 출구 관리형 독학재수학원 · 노원 윈터스쿨</title>
 <meta name="claude:search" content="소정재학원 1페이지 홈페이지 시안입니다. 노원역 근처 관리형 독학재수학원의 관리 방식, 선생님, 자습실, 수강료, 자주 묻는 질문, 오시는 길을 한 페이지에 담은 학원 소개 랜딩 페이지입니다. 모바일에서는 아래쪽에 전화·예약 버튼이 고정됩니다.">
@@ -385,5 +388,14 @@ footer a{color:#fff}
   <a class="c" href="tel:0269527267">전화 상담</a>
   <a class="r" href="https://naver.me/FMTACqKr" target="_blank" rel="noopener">방문 상담 예약</a>
 </div>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a');if(!a||typeof gtag!=='function')return;
+  var h=a.getAttribute('href')||'',where=a.closest('.bar')?'하단바':a.closest('.hero')?'첫화면':a.closest('header')?'상단':a.closest('.contact')?'상담안내':'본문';
+  if(h.indexOf('tel:')===0)gtag('event','전화_클릭',{위치:where});
+  else if(h.indexOf('naver.me')>-1)gtag('event','네이버예약_클릭',{위치:where});
+  else if(/map\.(naver|kakao)|google\.com\/maps/.test(h))gtag('event','지도_클릭',{위치:where});
+});
+</script>
 </body>
 </html>
