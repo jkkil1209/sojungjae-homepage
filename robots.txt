@@ -1,3 +1,17 @@
+# AI 검색 크롤러 (명시적 허용)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# 검색엔진 및 기타 모든 크롤러
 User-agent: *
 Allow: /
 
