@@ -472,10 +472,14 @@ def header(key, L):
         for k, _, name in PAGES if k != "home"
     )
     items += f'<a href="{L("home")}#results">진학 실적</a><a href="{L("home")}#price">수강료</a><a href="{L("home")}#map">오시는 길</a>'
+    home = L("home")
+    base = home[:-len("index.html")] if home.endswith("index.html") else home
+    if not base.endswith("/"):
+        base += "/"
     return f"""
 <header>
   <div class="wrap">
-    <a class="logo" href="{L("home")}">소정재학원<small>노원역 관리형 독학재수학원</small></a>
+    <a class="logo" href="{L("home")}"><img src="{base}images/logo-mark.png" alt="" width="36" height="36"><span>소정재학원<small>노원역 관리형 독학재수학원</small></span></a>
     <nav aria-label="사이트 메뉴">{items}</nav>
     <a class="tel-s" href="{TEL_LINK}">{TEL}</a>
   </div>
