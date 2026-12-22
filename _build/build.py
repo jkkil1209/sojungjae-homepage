@@ -471,7 +471,7 @@ def header(key, L):
         f'<a href="{L(k)}"{cur if k == key else ""}>{name}</a>'
         for k, _, name in PAGES if k != "home"
     )
-    items += f'<a href="{L("home")}#price">수강료</a><a href="{L("home")}#map">오시는 길</a>'
+    items += f'<a href="{L("home")}#results">진학 실적</a><a href="{L("home")}#price">수강료</a><a href="{L("home")}#map">오시는 길</a>'
     return f"""
 <header>
   <div class="wrap">
