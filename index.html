@@ -96,7 +96,8 @@ section{padding:64px 0}
 /* header */
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
-.logo{font-weight:800;font-size:19px;text-decoration:none;color:var(--navy)}
+.logo{font-weight:800;font-size:19px;text-decoration:none;color:var(--navy);display:flex;align-items:center;gap:8px}
+.logo img{width:36px;height:36px;flex:none}
 .logo small{display:block;font-size:11.5px;font-weight:500;color:var(--mute);margin-top:-2px}
 nav{display:none;gap:22px;font-size:15px}
 nav a{text-decoration:none;color:var(--mute)}
@@ -217,7 +218,7 @@ footer a{color:#fff}
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top">소정재학원<small>노원역 관리형 독학재수학원</small></a>
+    <a class="logo" href="#top"><img src="images/logo-mark.png" alt="" width="36" height="36"><span>소정재학원<small>노원역 관리형 독학재수학원</small></span></a>
     <nav aria-label="페이지 메뉴">
       <a href="#manage">관리 방식</a><a href="#teachers">선생님</a><a href="#results">진학 실적</a><a href="#space">공부 환경</a><a href="#price">수강료</a><a href="#fee-notice">교습비 게시표</a><a href="#faq">자주 묻는 질문</a><a href="#map">오시는 길</a>
     </nav>
