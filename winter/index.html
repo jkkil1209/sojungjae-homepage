@@ -228,7 +228,9 @@
 document.addEventListener('click',function(e){
   var a=e.target.closest('a');if(!a||typeof gtag!=='function')return;
   var h=a.getAttribute('href')||'',where=a.closest('.bar')?'하단바':a.closest('.hero,.phero')?'첫화면':a.closest('header')?'상단':a.closest('.contact')?'상담안내':'본문';
-  if(h.indexOf('tel:')===0)gtag('event','전화_클릭',{위치:where,페이지:location.pathname});
+  var ev=a.getAttribute('data-ev');
+  if(ev)gtag('event',ev,{위치:where});
+  else if(h.indexOf('tel:')===0)gtag('event','전화_클릭',{위치:where,페이지:location.pathname});
   else if(h.indexOf('naver.me')>-1)gtag('event','네이버예약_클릭',{위치:where,페이지:location.pathname});
   else if(/map\.(naver|kakao)|google\.com\/maps/.test(h))gtag('event','지도_클릭',{위치:where,페이지:location.pathname});
 });
