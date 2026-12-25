@@ -185,3 +185,19 @@ nav a[aria-current]{color:var(--navy);font-weight:700}
 .revband .rk{color:var(--lime);font-weight:700;font-size:14px}
 .revband .rt{font-size:clamp(19px,3vw,24px);font-weight:700;margin-top:4px}
 .revband .rt b{color:var(--lime)}
+
+.hours{margin-top:22px;border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}
+.hours h3{color:var(--navy)}
+.hours dl{display:grid;gap:12px;margin:14px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.hours dl div{background:var(--sky);border-radius:12px;padding:14px 16px}
+.hours dt{font-weight:700;color:var(--navy);font-size:14.5px}
+.hours dd{margin:4px 0 0;font-weight:600;font-size:16.5px}
+.hours>p{color:var(--mute);font-size:15.5px}
+.hours details{border:0;margin-top:10px}
+.hours summary{font-size:16px}
+.hours table{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:6px}
+.hours th,.hours td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+.hours thead th{color:var(--mute);font-size:13.5px}
+.hours tbody th{color:var(--navy);white-space:nowrap}
+.hours td:nth-child(2){white-space:nowrap}
+.hours tr.st td:last-child{font-weight:600}

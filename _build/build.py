@@ -37,6 +37,10 @@ ORG = {
     "name": "소정재학원",
     "url": SITE + "/",
     "telephone": "+82-2-6952-7267",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "07:30", "closes": "22:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "13:00", "closes": "22:00"}
+  ],
     "address": {
         "@type": "PostalAddress",
         "streetAddress": "노원로 449 명주빌딩 7층",
