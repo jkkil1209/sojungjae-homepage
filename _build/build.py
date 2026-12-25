@@ -587,7 +587,7 @@ PREVIEW = [False]
 PREVIEW_META = '<meta name="claude:search" content="소정재학원 홈페이지 여러 페이지 시안입니다. 노원역 독학재수학원의 첫 페이지와 독학재수반, 윈터스쿨, 선생님 소개, 하루 관리 방식 페이지를 메뉴로 오가며 볼 수 있는 학원 웹사이트입니다.">\n'
 VERIFY = """<meta name="google-site-verification" content="19ooKCjp49AnZcQJvknFxs9kAiIreO_avLXyugQL_9M" />
 <meta name="naver-site-verification" content="4af185cb42a0f0f18f4a16fdb938aa1dd6f26e08" />
-<meta name="keywords" content="노원 독학재수학원, 노원 재수학원, 노원역 독학재수학원, 노원 윈터스쿨, 중계동 독학재수학원, 은행사거리 독학재수학원, 관리형 독학재수학원, 소정재학원">
+<meta name="keywords" content="노원 독학재수학원, 노원 재수학원, 노원역 독학재수학원, 노원 윈터스쿨, 중계동 독학재수학원, 은행사거리 독학재수학원, 관리형 독학재수학원, 소정재학원, 소정제학원">
 """
 
 if __name__ == "__main__":
