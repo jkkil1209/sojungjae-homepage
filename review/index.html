@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>네이버 리뷰 쓰기 | 소정재학원</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<meta name="theme-color" content="#232f66">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#161c33;background:#fff;font:18px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
+main{max-width:480px;margin:0 auto;padding:40px 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:#232f66}
+.brand img{width:40px;height:40px}
+h1{margin:32px 0 10px;font-size:32px;line-height:1.25;letter-spacing:-.02em;color:#232f66}
+p{margin:0}
+a{color:#232f66}
+.open{display:block;margin:28px 0 24px;padding:20px;border-radius:12px;background:#232f66;color:#fff;font-size:22px;font-weight:700;text-align:center;text-decoration:none}
+a:focus-visible{outline:3px solid #b6d334;outline-offset:3px}
+.web{color:#555d78;font-size:17px}
+.web a{display:inline-block;padding:6px 0;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img src="/images/logo-mark.png" alt="">소정재학원</div>
+<h1>네이버 리뷰 쓰기</h1>
+<p>아래 버튼을 누르시면 네이버 앱에서 소정재학원 리뷰 화면이 열립니다.</p>
+<a class="open" id="open" href="https://m.place.naver.com/place/1572411895/review/visitor">네이버 앱으로 열기</a>
+<p class="web">네이버 앱이 없으시면<br><a href="https://m.place.naver.com/place/1572411895/review/visitor">인터넷으로 열기</a></p>
+</main>
+<script>
+(function(){
+  var web='https://m.place.naver.com/place/1572411895/review/visitor';
+  var ua=navigator.userAgent;
+  // 네이버 앱 안에서 열린 경우에는 바로 리뷰 화면으로 이동
+  if(/NAVER\(inapp/i.test(ua)){location.replace(web);return;}
+  var path='inappbrowser?url='+encodeURIComponent(web)+'&target=new&version=6';
+  var open=document.getElementById('open');
+  if(/Android/i.test(ua)){
+    // browser_fallback_url은 넣지 않는다. 자동 실행이 막히면 로그인 안 된 브라우저로 넘어가 버리기 때문.
+    open.href='intent://'+path+'#Intent;scheme=naversearchapp;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.nhn.android.search;end';
+    // 브라우저가 허용하면 버튼을 누르지 않아도 열린다. 막히면 버튼이 그대로 남는다.
+    window.addEventListener('load',function(){location.href=open.href;});
+  }else if(/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)){
+    // 아이폰은 앱이 없을 때 자동 실행하면 오류 창이 떠서 버튼으로만 연다.
+    open.href='naversearchapp://'+path;
+  }
+})();
+</script>
+</body>
+</html>
