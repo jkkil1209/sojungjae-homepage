@@ -172,7 +172,7 @@ DOKHAK = {
         <ul><li>모의고사비 1회 28,000원 별도</li><li>급식 1식 8,100원, 선택 신청</li></ul>
       </div>
       <div class="pbox">
-        <h3>12월 31일까지 등록 혜택</h3>
+        <h3>1월 2일(토) 개강일까지 등록 혜택</h3>
         <ul><li><b>1월 과정 등록 시 12월 과정 50% 할인</b> (12월은 등록일수만큼 결제)</li><li>먼저 등록한 학생부터 좌석 선택</li></ul>
         <p class="note">교습비등 게시표는 <a href="{L("home")}#fee-notice">첫 페이지</a>에서 보실 수 있습니다.</p>
       </div>
@@ -228,7 +228,7 @@ WINTER = {
 
 <section class="alt">
   <div class="wrap">
-    <h2>12월 31일까지 등록 혜택</h2>
+    <h2>1월 2일(토) 개강일까지 등록 혜택</h2>
     <div class="cards">
       <div class="card"><span class="tag">50% 할인</span><h3>12월 과정</h3><p>1월 과정을 등록하면 12월 과정을 50% 할인합니다. 12월은 등록일수만큼 결제합니다.</p></div>
       <div class="card"><span class="tag">10% 할인</span><h3>1월+2월 동시 등록</h3><p>1월과 2월 과정을 함께 등록(결제)하면 수강료를 10% 할인합니다.</p></div>
