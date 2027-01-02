@@ -169,7 +169,7 @@ DOKHAK = {
       <div class="pbox main">
         <div>독학재수반 · 검정고시반</div>
         <div class="big">월 65만 원</div>
-        <ul><li>모의고사비 1회 28,000원 별도</li><li>급식 1식 8,100원, 선택 신청</li></ul>
+        <ul><li>모의고사비 별도</li><li>급식 1식 8,100원, 선택 신청</li></ul>
       </div>
       <div class="pbox">
         <h3>1월 2일(토) 개강일까지 등록 혜택</h3>
